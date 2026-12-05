@@ -21,7 +21,7 @@ Card Clients dataset.
 ## Final Test Performance
 
 | Metric | Result |
-|--------|--------|
+
 | Accuracy | 78.11% |
 | Precision | 50.46% |
 | Recall | 60.34% |
@@ -69,3 +69,6 @@ The estimated probabilities have not been separately calibrated.
 
 This application is an academic prototype intended for
 decision support, not automatic credit approval or rejection.
+
+## Accessing the deployed aaplication
+https://credit-default-risk-assessment.streamlit.app/
